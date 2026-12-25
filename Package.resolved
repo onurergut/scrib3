@@ -1,5 +1,5 @@
 {
-  "originHash" : "9f88f9fcebb022aa58e753a8306dbcd7ed367294d25ed7cb4e9d81b04834f93b",
+  "originHash" : "12a1ad9ca880bbb57d46ff24fde67a30358b1f5964c443c8136a9548bd1ce97d",
   "pins" : [
     {
       "identity" : "swift-argument-parser",
@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/argmaxinc/WhisperKit.git",
       "state" : {
-        "revision" : "1bbc57cb7fe6410248a685b1c5a3c6d56adc2ed4",
-        "version" : "1.1.1"
+        "revision" : "a2e6e622cb6d26dda8df9f3182bd72575432e655",
+        "version" : "1.2.0"
       }
     }
   ],
