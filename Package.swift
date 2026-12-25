@@ -11,7 +11,7 @@ let package = Package(
         .executable(name: "scrib3", targets: ["Scrib3App"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/argmaxinc/WhisperKit.git", exact: "1.1.1"),
+        .package(url: "https://github.com/argmaxinc/WhisperKit.git", exact: "1.2.0"),
     ],
     targets: [
         .target(
